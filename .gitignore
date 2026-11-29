@@ -1,0 +1,21 @@
+﻿# Secrets & Environment
+.streamlit/secrets.toml
+.env
+
+# Python & Virtual Environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Demo Recordings & Temporary Files
+recordings/
+_tmp_*.html
+*.webm
+*.mp4
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
