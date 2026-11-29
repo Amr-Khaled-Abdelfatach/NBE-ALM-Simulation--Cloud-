@@ -1,0 +1,11 @@
+name: Keep Streamlit App Awake
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping App
+        run: curl -s -L "https://g7mwd2szzuwdjprhcphxqd.streamlit.app/" > /dev/null
