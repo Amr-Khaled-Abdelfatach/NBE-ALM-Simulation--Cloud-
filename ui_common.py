@@ -1893,6 +1893,7 @@ def style_nbe_figure(fig, height=None):
     grid = "#35684D" if dark else "#E6EFEA"
     axis_line = "#4D8A6B" if dark else "#CFE2D7"
     fig.update_layout(
+        autosize=True,
         template="plotly_dark" if dark else "plotly_white",
         paper_bgcolor=bg,
         plot_bgcolor=bg,
