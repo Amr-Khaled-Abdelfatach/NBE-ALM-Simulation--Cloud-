@@ -411,6 +411,78 @@ def main():
         initial_sidebar_state=INITIAL_SIDEBAR_STATE,
     )
     st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
+    st.markdown("""
+<style>
+html, body, [data-testid="stAppViewContainer"] {
+    overflow-x: hidden !important;
+}
+.block-container {
+    padding-top: 1.5rem !important;
+    padding-bottom: 2rem !important;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+    max-width: 100% !important;
+}
+@media (max-width: 1200px) {
+    .block-container {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+    [data-testid="stHorizontalBlock"] {
+        flex-wrap: wrap !important;
+        gap: 0.75rem !important;
+    }
+}
+@media (max-width: 768px) {
+    .block-container {
+        padding-top: 1rem !important;
+        padding-left: 0.65rem !important;
+        padding-right: 0.65rem !important;
+    }
+    [data-testid="stHorizontalBlock"] {
+        flex-direction: column !important;
+        gap: 0.6rem !important;
+    }
+    [data-testid="column"] {
+        width: 100% !important;
+        flex: 1 1 100% !important;
+        min-width: 100% !important;
+    }
+    .scn-banner {
+        padding: 12px !important;
+    }
+    .scn-title {
+        font-size: 1.15rem !important;
+        line-height: 1.3 !important;
+    }
+    .scn-meta {
+        font-size: 0.78rem !important;
+    }
+    [data-testid="stTabs"] [role="tablist"] {
+        overflow-x: auto !important;
+        flex-wrap: nowrap !important;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+    [data-testid="stTabs"] [role="tablist"]::-webkit-scrollbar {
+        display: none;
+    }
+    [data-testid="stTabs"] button {
+        white-space: nowrap !important;
+        font-size: 0.85rem !important;
+        padding: 0.4rem 0.75rem !important;
+    }
+    .js-plotly-plot, .plot-container {
+        max-width: 100% !important;
+    }
+    .stButton > button, .stDownloadButton > button {
+        width: 100% !important;
+        min-height: 44px !important;
+        font-size: 0.9rem !important;
+    }
+}
+</style>
+""", unsafe_allow_html=True)
     _init_state()
 
     ctx, history, db_connected, connection_error = _build_context()
